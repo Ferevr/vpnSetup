@@ -33,4 +33,4 @@ if exist "C:\Program Files\Vagrant\bin\vagrant.exe" (
 curl https://raw.githubusercontent.com/Ferevr/vpnSetup/refs/heads/main/Vagrantfile --output Vagrantfile
 set /p "TAILSCALE_ROUTES=INTRODUCE LAS SUBREDES EN CIDR A LAS QUE QUIERES TENER ACCESO (SEPARADAS POR COMAS Y SIN ESPACIOS): "
 
-vagrant up
+C:\Program Files\Vagrant\bin\vagrant.exe up
